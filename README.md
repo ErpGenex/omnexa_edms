@@ -1,10 +1,7 @@
-# Omnexa EDMS
+# omnexa_edms
 
-Electronic document archiving and records management (**الأرشفة الإلكترونية**).
+Frappe/ERPGenex application.
 
-Replaces the legacy **Document Control** engineering sidebar entry with a dedicated app workspace **Electronic Archive**, while reusing the central `Omnexa Document Register` from `omnexa_eng_document_control`.
+**Documentation:** [`Docs/archive/apps/omnexa_edms/`](../../Docs/archive/apps/omnexa_edms/)
 
-```bash
-bench --site <site> install-app omnexa_edms
-bench --site <site> migrate
-```
+Server docs vault: [`Docs/README.md`](../../Docs/README.md)

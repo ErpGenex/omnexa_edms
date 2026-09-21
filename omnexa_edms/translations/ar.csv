@@ -9,6 +9,8 @@ All,الكل
 All activities,كل الأنشطة
 All branches,كل الفروع
 ALM,إدارة الأصول والخصوم
+API,واجهة API
+APPROVED,معتمد
 Asset Insurance,تأمين الأصول
 Assigned To,مُسند إلى
 Assigned To Me,المُسند إليّ
@@ -49,7 +51,7 @@ Cost Center,مركز التكلفة
 Country,الدولة
 Create,إنشاء
 Create or review your first **Construction CDE Document** record from this workspace.,أنشئ أو راجع أول سجل **المقاولات CDE مستند** من مساحة العمل هذه.
-Create or review your first **Engineering Document Register** record from this workspace.,أنشئ أو راجع أول سجل **سجل بند واجهة** من مساحة العمل هذه.
+Create or review your first **Engineering Document Register** record from this workspace.,أنشئ أو راجع أول سجل **سجل هندسة مستند** من مساحة العمل هذه.
 Create or review your first **Omnexa Document Control Settings** record from this workspace.,أنشئ أو راجع أول سجل **إعدادات Omnexa مستند التحكم** من مساحة العمل هذه.
 Create or review your first **Omnexa Document Register** record from this workspace.,أنشئ أو راجع أول سجل **سجل Omnexa مستند** من مساحة العمل هذه.
 Credit Engine,محرك الائتمان
@@ -68,10 +70,11 @@ Development Project,مشروع تطوير
 Development Project Register,سجل مشاريع التطوير
 Development project register,سجل مشاريع التطوير
 Documents & Integration,المستندات والتكامل
+DRAFT,مسودة
 E-Invoice,الفاتورة الإلكترونية
 Edit,تعديل
 Education,التعليم
-Electronic Archive,بند واجهة
+Electronic Archive,Electronic Archive
 Engineering Consulting,الاستشارات الهندسية
 Erpgenex Property Mgmt,إدارة العقارات
 Erpgenex Realestate Dev,التطوير العقاري
@@ -96,10 +99,10 @@ Fixed Assets,الأصول الثابتة
 Form,نموذج
 Further,المزيد
 General Ledger,دفتر الأستاذ العام
-Get started with Construction CDE Document,CDE — بند واجهة
-Get started with Engineering Document Register,سجل بند واجهة
-Get started with Omnexa Document Control Settings,إعدادات Omnexa — بند واجهة
-Get started with Omnexa Document Register,سجل Omnexa — بند واجهة
+Get started with Construction CDE Document,ابدأ بـ المقاولات CDE مستند
+Get started with Engineering Document Register,سجل ابدأ بـ هندسة مستند
+Get started with Omnexa Document Control Settings,إعدادات ابدأ بـ Omnexa مستند التحكم
+Get started with Omnexa Document Register,سجل ابدأ بـ Omnexa مستند
 GL Account,حساب GL
 Global Defaults,الإعدادات العامة
 Governance,الحوكمة
@@ -134,17 +137,10 @@ Leasing Finance,التمويل التأجيري
 Leasing Mandate,تفويض تأجير
 Legal,القانون
 Legal Appointment,موعد قانوني
-Legal Branch,فرع قانوني
 Legal Case,قضية قانونية
 Legal Client,عميل قانوني
-Legal Conflict Check,فحص تعارض المصالح
 Legal Consultation,استشارة قانونية
-Legal Department,الإدارة القانونية
-Legal Document,مستند قانوني
-Legal Hearing,جلسة محكمة
 Legal Matter,ملف قانوني
-Legal Office,المكتب القانوني
-Legal Task,مهمة قانونية
 List,قائمة
 Login,تسجيل الدخول
 Logout,تسجيل الخروج
@@ -175,7 +171,9 @@ Owner reporting & trust accounting,تقارير الملاك والحسابات 
 Owner Statement,كشف حساب المالك
 Payment Entry,سند قبض/صرف
 Payment Plan Item,بند خطة السداد
+PENDING,قيد الانتظار
 Pending,قيد الانتظار
+PENDING_APPROVAL,قيد الموافقة
 Permit Milestone,معلم التصريح
 Platform & Administration,المنصة والإدارة
 PMC Lease Liability Schedule,جدول التزام الإيجار IFRS 16
@@ -215,6 +213,7 @@ RE unit inventory (sales),مخزون وحدات البيع
 RE Unit Inventory Overview,نظرة عامة على مخزون الوحدات
 Real Estate,العقارات
 Refresh,تحديث
+REJECTED,مرفوض
 Reload,إعادة تحميل
 Rent Aging,أعمار الإيجارات
 Rent billing register,سجل فوترة الإيجار
@@ -228,7 +227,7 @@ Reservations & unit holds,الحجوزات وحجز الوحدات
 Restaurant,المطاعم
 "Return here for shortcuts, charts, and lists for **Audit & Compliance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **التدقيق والامتثال**.
 "Return here for shortcuts, charts, and lists for **Core ERP**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ERP الأساسي**.
-"Return here for shortcuts, charts, and lists for **Electronic Archive**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **بند واجهة**.
+"Return here for shortcuts, charts, and lists for **Electronic Archive**.","Return here for shortcuts, charts, and lists for **Electronic Archive**."
 Sales Booking,حجز بيع
 Sales booking register,سجل حجوزات البيع
 Sales Commission Accrual,استحقاق عمولات المبيعات
@@ -252,6 +251,7 @@ Submit,إرسال
 Supplier,المورد
 System Manager,مدير النظام
 Task List,قائمة المهام
+Tenant (Customer),المستأجر (العميل)
 This Month,هذا الشهر
 This Week,هذا الأسبوع
 Timezone,المنطقة الزمنية
