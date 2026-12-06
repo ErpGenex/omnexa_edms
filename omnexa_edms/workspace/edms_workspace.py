@@ -68,8 +68,11 @@ def sync_edms_workspace_menu(*, save: bool = True, rebuild: bool = True) -> dict
 	stats["shortcuts"] = len(ws.shortcuts or [])
 	drop_missing_workspace_dashboard_links(ws)
 	ws.content = build_content_from_link_rows(rows, ws, title="Electronic Archive", slug="edms")
-	ws.public = 1
-	ws.is_hidden = 0
+	from omnexa_core.omnexa_core.sidebar_freeze import sidebar_freeze_active
+
+	if not sidebar_freeze_active():
+		ws.public = 1
+		ws.is_hidden = 0
 	if save:
 		ws.flags.ignore_permissions = True
 		ws.flags.ignore_version = True
