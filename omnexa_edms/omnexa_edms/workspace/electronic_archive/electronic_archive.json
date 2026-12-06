@@ -15,7 +15,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcc1 Document Registry",
+   "label": "📁 Document Registry",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -44,7 +44,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcca Archive Reports",
+   "label": "📊 Archive Reports",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -75,7 +75,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udd17 Vertical Sources",
+   "label": "🔗 Vertical Sources",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -104,7 +104,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcb3 ERP masters \u00b7 1",
+   "label": "💳 ERP masters · 1",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -193,7 +193,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcb3 ERP masters \u00b7 2",
+   "label": "💳 ERP masters · 2",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -282,7 +282,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcb3 ERP masters \u00b7 3",
+   "label": "💳 ERP masters · 3",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -371,7 +371,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcb3 ERP masters \u00b7 4",
+   "label": "💳 ERP masters · 4",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -460,7 +460,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcb3 ERP masters \u00b7 5",
+   "label": "💳 ERP masters · 5",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -519,7 +519,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcc8 ERP reports \u00b7 1",
+   "label": "📈 ERP reports · 1",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -594,7 +594,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\ud83d\udcc8 ERP reports \u00b7 2",
+   "label": "📈 ERP reports · 2",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -618,13 +618,10 @@
  "name": "Electronic Archive",
  "number_cards": [],
  "owner": "Administrator",
- "parent_page": "Compliance & Audit",
+ "parent_page": "Admin",
  "public": 1,
  "quick_lists": [],
  "roles": [
-  {
-   "role": "System Manager"
-  },
   {
    "role": "Company Admin"
   },
@@ -633,9 +630,12 @@
   },
   {
    "role": "Omnexa EDMS User"
+  },
+  {
+   "role": "System Manager"
   }
  ],
- "sequence_id": 12.04,
+ "sequence_id": 68.0,
  "shortcuts": [
   {
    "color": "Blue",
