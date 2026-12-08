@@ -51,6 +51,7 @@ Cost Center,مركز التكلفة
 Country,الدولة
 Create,إنشاء
 Create or review your first **Construction CDE Document** record from this workspace.,أنشئ أو راجع أول سجل **المقاولات CDE مستند** من مساحة العمل هذه.
+Create or review your first **Customer** record from this workspace.,أنشئ أو راجع أول سجل **العميل** من مساحة العمل هذه.
 Create or review your first **Engineering Document Register** record from this workspace.,أنشئ أو راجع أول سجل **سجل هندسة مستند** من مساحة العمل هذه.
 Create or review your first **Omnexa Document Control Settings** record from this workspace.,أنشئ أو راجع أول سجل **إعدادات Omnexa مستند التحكم** من مساحة العمل هذه.
 Create or review your first **Omnexa Document Register** record from this workspace.,أنشئ أو راجع أول سجل **سجل Omnexa مستند** من مساحة العمل هذه.
@@ -100,6 +101,7 @@ Form,نموذج
 Further,المزيد
 General Ledger,دفتر الأستاذ العام
 Get started with Construction CDE Document,ابدأ بـ المقاولات CDE مستند
+Get started with Customer,ابدأ بـ العميل
 Get started with Engineering Document Register,سجل ابدأ بـ هندسة مستند
 Get started with Omnexa Document Control Settings,إعدادات ابدأ بـ Omnexa مستند التحكم
 Get started with Omnexa Document Register,سجل ابدأ بـ Omnexa مستند
@@ -136,10 +138,8 @@ Leasing & occupancy (IFRS 16 / IPSAS rent),التأجير والإشغال (IFRS
 Leasing Finance,التمويل التأجيري
 Leasing Mandate,تفويض تأجير
 Legal,القانون
-Legal Appointment,موعد قانوني
 Legal Case,قضية قانونية
 Legal Client,عميل قانوني
-Legal Consultation,استشارة قانونية
 Legal Matter,ملف قانوني
 List,قائمة
 Login,تسجيل الدخول
@@ -227,7 +227,7 @@ Reservations & unit holds,الحجوزات وحجز الوحدات
 Restaurant,المطاعم
 "Return here for shortcuts, charts, and lists for **Audit & Compliance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **التدقيق والامتثال**.
 "Return here for shortcuts, charts, and lists for **Core ERP**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ERP الأساسي**.
-"Return here for shortcuts, charts, and lists for **Electronic Archive**.","Return here for shortcuts, charts, and lists for **Electronic Archive**."
+"Return here for shortcuts, charts, and lists for **Electronic Archive**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **Electronic Archive**.
 Sales Booking,حجز بيع
 Sales booking register,سجل حجوزات البيع
 Sales Commission Accrual,استحقاق عمولات المبيعات
